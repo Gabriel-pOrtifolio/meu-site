@@ -1,0 +1,10 @@
+/* responsive.css — telas pequenas e movimento reduzido */
+@media(max-width:900px){
+ #burger{display:block}
+ .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--line);gap:16px}
+ .links.open{display:flex}
+ .about,.calc,.ct,.stage{grid-template-columns:1fr}.about .photo{max-width:200px}
+ #num{font-size:7rem}.pr{display:none}.pw{min-height:260px}
+ .hs{height:300vh}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}#h1 .w>span{transform:none}}
